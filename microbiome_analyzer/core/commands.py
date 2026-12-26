@@ -2145,7 +2145,6 @@ def write_phate(
             if v:
                 cmd += ' --p-%ss %s' % (k, v)
     cmd += ' --no-clusters'
-    cmd += ' --separate'
     cmd += ' --verbose\n\n'
     i_f = [meta]
     if not to_do(new_tsv):
